@@ -1,0 +1,15 @@
+node_modules/
+src/node_modules/
+.next/
+src/.next/
+out/
+src/out/
+*.tsbuildinfo
+src/tsconfig.tsbuildinfo
+.env
+.env.local
+.env*.local
+src/.env
+src/.env.local
+src/.env*.local
+.DS_Store
